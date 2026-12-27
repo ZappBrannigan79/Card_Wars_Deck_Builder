@@ -1,8 +1,8 @@
-// Card Wars Deck Builder service worker — v1.1
+// Card Wars Deck Builder service worker — v1.2
 // Cache-first app shell so the installed app opens instantly and works
 // offline; network-first for the page itself so a new index.html upload
 // reaches everyone on their next open.
-const CACHE = "cwdb-v1.1";
+const CACHE = "cwdb-v1.2";
 const APP_SHELL = [
   "./",
   "./index.html",
